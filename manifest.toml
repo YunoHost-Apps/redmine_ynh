@@ -78,6 +78,7 @@ ram.runtime = "50M"
         "uuid-dev",
         "zlib1g-dev",
         "openssl",
+        "ruby-erubi",
     ]
 
     [resources.database]
