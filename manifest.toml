@@ -79,6 +79,7 @@ ram.runtime = "50M"
         "zlib1g-dev",
         "openssl",
         "ruby-erubi",
+        "ruby-activesupport",
     ]
 
     [resources.database]
