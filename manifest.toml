@@ -80,6 +80,7 @@ ram.runtime = "50M"
         "openssl",
         "ruby-erubi",
         "ruby-activesupport",
+        "ruby-uri-template",
     ]
 
     [resources.database]
