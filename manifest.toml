@@ -81,7 +81,7 @@ ram.runtime = "50M"
         "ruby-erubi",
         "ruby-activesupport",
         "ruby-uri-template",
-        "rake",
+        "ruby-rake-ant",
     ]
 
     [resources.database]
