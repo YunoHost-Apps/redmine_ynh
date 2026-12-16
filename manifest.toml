@@ -7,7 +7,7 @@ name = "Redmine"
 description.en = "Flexible project management Web application"
 description.fr = "Gestionnaire de projet flexible sous forme d'application Web"
 
-version = "7.0.3~ynh1"
+version = "7.0.4~ynh1"
 
 maintainers = []
 
@@ -39,8 +39,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/redmine/redmine/archive/refs/tags/7.0.3.tar.gz"
-    sha256 = "1146a4e6a4b501ce94c98901dc1e4ea857c4f13dab980efb7169cd6c89bf9241"
+    url = "https://github.com/redmine/redmine/archive/refs/tags/7.0.4.tar.gz"
+    sha256 = "b5ca95903783bb6f05eadfb491cbae1bef94b84050763988946bceb02d6befad"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]

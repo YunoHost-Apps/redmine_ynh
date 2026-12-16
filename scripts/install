@@ -37,9 +37,14 @@ EOF
 #=================================================
 ynh_script_progression "Building $app..."
 
-_redmine_ruby_install
+#_redmine_ruby_install
 
 pushd "$install_dir"
+	gem update --system
+	gem install bundler --no-document
+	ynh_hide_warnings ynh_exec_as_app LD_PRELOAD=libjemalloc.so bundle config set deployment 'true'
+	ynh_hide_warnings ynh_exec_as_app LD_PRELOAD=libjemalloc.so bundle config set without 'development test'
+	ynh_hide_warnings ynh_exec_as_app LD_PRELOAD=libjemalloc.so bundle install
 	ynh_hide_warnings ynh_exec_as_app bundle exec rake generate_secret_token RAILS_ENV=production
 	ynh_hide_warnings ynh_exec_as_app bundle exec rake db:migrate RAILS_ENV=production
     #ynh_hide_warnings ynh_exec_as_app bundle exec rake redmine:load_default_data RAILS_ENV=production

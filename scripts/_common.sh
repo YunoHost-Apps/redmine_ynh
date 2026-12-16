@@ -6,9 +6,8 @@
 
 _redmine_ruby_install() {
     pushd "$install_dir"
-        gem update --system 3.4.22 --no-document
-        gem install bundler passenger --no-document
-        bundle config set --local without 'development test rmagick'
-        bundle install
+        ynh_exec_as_app RAILS_ENV=production bundle config set --local path 'bin/bundle'
+        ynh_hide_warnings ynh_exec_as_app RAILS_ENV=production bundle config set --local without 'development test'
+        ynh_hide_warnings ynh_exec_as_app RAILS_ENV=production bundle install
     popd
 }
