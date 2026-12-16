@@ -85,6 +85,7 @@ ram.runtime = "50M"
         "ruby-erubis",
         "ruby-tzinfo",
         "ruby-builder",
+        "rake",
     ]
 
     [resources.database]
