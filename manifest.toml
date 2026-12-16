@@ -78,14 +78,6 @@ ram.runtime = "50M"
         "uuid-dev",
         "zlib1g-dev",
         "openssl",
-        "ruby-erubi",
-        "ruby-activesupport",
-        "ruby-uri-template",
-        "ruby-rake-ant",
-        "ruby-erubis",
-        "ruby-tzinfo",
-        "ruby-builder",
-        "rake",
     ]
 
     [resources.database]
